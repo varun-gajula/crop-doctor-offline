@@ -8,9 +8,9 @@
 
 ## Links
 
-- **Demo Video:** [Watch Demo Video (<placeholder>)](https://github.com/varun-gajula/crop-doctor-offline)
+- **Demo Video:** [Watch Demo Video](https://youtu.be/3pFZ7QFR9dA?si=ReKzLgYx4HGXi8wR)
 - **Final Project Report:** docs/Final_Project_Report.docx *(submission document)*
-- **Releases:** [Download Latest APK (<releases link>)](https://github.com/varun-gajula/crop-doctor-offline/releases)
+- **Releases:** [Download Latest APK](https://github.com/varun-gajula/crop-doctor-offline/releases)
 
 ---
 
@@ -291,5 +291,4 @@ The vision model is trained using MobileNetV3-Large with linear classification h
 
 ## Team & Mentors
 
-- **Team Members:** `<team members>`
-- **Project Mentor:** `<mentor>`
+- **Team Members:** Varun Gajula (solo project)
